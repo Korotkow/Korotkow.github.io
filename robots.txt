@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kastomriko.github.io/sitemap.xml
-Sitemap: https://kastomriko.github.io/oshibkikotla/sitemap.xml
+Sitemap: https://korotkow.github.io/sitemap.xml
+Sitemap: https://korotkow.github.io/oshibkikotla/sitemap.xml
