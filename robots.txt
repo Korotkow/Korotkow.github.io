@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /1/
+Disallow: /ipkorotkov-ru/
 
 Sitemap: https://korotkow.github.io/sitemap.xml
 Sitemap: https://korotkow.github.io/oshibkikotla/sitemap.xml
