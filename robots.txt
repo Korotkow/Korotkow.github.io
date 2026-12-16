@@ -5,4 +5,3 @@ Disallow: /ipkorotkov-ru/
 Disallow: /luchshietovary/
 
 Sitemap: https://korotkow.github.io/sitemap.xml
-Sitemap: https://korotkow.github.io/oshibkikotla/sitemap.xml
